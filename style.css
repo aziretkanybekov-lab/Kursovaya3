@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f2f2f2;
+    color: #333;
+}
+
+header {
+    background: #4a90e2;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #4a90e2;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #2f6fb0;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
